@@ -8,7 +8,7 @@
 |---|---|
 | Design Skill | [`.claude/skills/bloom-design/SKILL.md`](../../.claude/skills/bloom-design/SKILL.md)：品牌定位、色彩與字體 token、版面、元件規格、響應式與動態規則、驗收清單。以 frontend-design 的原則為基礎，數值為本專案自訂。 |
 | 設計工具 | [Pencil](https://pen.dev)，經 Pencil MCP 由 Claude Code 操作。原檔：[`bloom.pen`](bloom.pen)（`.pen` 為加密格式，請用 Pencil 開啟）。 |
-| 圖片 | 首頁主視覺與品牌故事照片由 Pencil 內建 AI 生圖產生（`generated-1.png`、`generated.png`），轉成 JPEG 放在 `public/images/hero.jpg`、`story.jpg`。商品照片沿用 Unsplash，改用 1200px 寬。 |
+| 圖片 | 首頁主視覺與品牌故事照片由 Pencil 內建 AI 生圖產生（`ai-hero-vase.jpg`、`ai-story-florist.jpg`），另存一份放在 `public/images/hero.jpg`、`story.jpg`。商品照片沿用 Unsplash，改用 1200px 寬。 |
 | 切版 | Express + EJS + Tailwind CSS v4。`public/css/input.css` 的 `@theme` 與 `.pen` 變數同名。 |
 
 ## `bloom.pen` 結構
