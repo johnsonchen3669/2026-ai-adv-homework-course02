@@ -218,6 +218,19 @@ it('should work with session ID', async () => {
 });
 ```
 
+## 瀏覽器 E2E 測試（綠界金流）
+
+API 測試之外，另有一套在真的瀏覽器裡跑綠界付款流程的 E2E 測試。它是 Claude Code Skill，不是 Vitest 測試，不會被 `npm run test` 執行。
+
+- **執行方式**：在專案根目錄啟動 Claude Code，輸入 `/e2e-payment-test`。第一次使用時要允許載入 `.mcp.json` 的 `playwright` MCP。
+- **測試情境**：結帳欄位驗證錯誤、進入綠界後未付款返回、綠界測試信用卡付款成功、到綠界測試後台查詢訂單。每個情境同時驗證畫面與 API 資料。
+- **伺服器**：Skill 會先檢查 `http://localhost:3001`，沒有在執行就用 `npm run css:build` 與 `npm run dev:server` 啟動，測試結束後再停掉；使用者自己啟動的伺服器不會被停掉。
+- **測試帳號**：每次註冊新帳號 `e2e-<RUN>@example.com`，`RUN` 精確到秒，重跑不會撞號。
+- **人工步驟**：綠界測試後台登入有圖形驗證碼，需要手動輸入。
+- **產物**：報告與截圖存在 `docs/e2e/reports/<RUN>/`，已列入 `.gitignore`，不進版控。
+
+完整說明與錄影腳本見 [docs/e2e/README.md](e2e/README.md)，測試步驟見 [`.claude/skills/e2e-payment-test/SKILL.md`](../.claude/skills/e2e-payment-test/SKILL.md)。
+
 ## 常見陷阱
 
 ### 1. 測試順序依賴

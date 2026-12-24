@@ -12,6 +12,16 @@
 ├── database.sqlite                 # SQLite 資料庫檔案（自動建立）
 ├── .env                            # 環境變數（不進版控）
 ├── .env.example                    # 環境變數範本
+├── .mcp.json                       # Claude Code 的 Playwright MCP 設定（E2E Skill 用）
+├── .codex/config.toml              # Codex 的 Playwright MCP 設定
+├── .agents/                        # 共用 agent 設定，skills 連結到 .claude/skills
+├── .claude/skills/
+│   ├── bloom-design/               # 設計系統 Skill：token、元件規格、響應式與動態規則
+│   └── e2e-payment-test/           # 綠界金流瀏覽器 E2E 測試 Skill（/e2e-payment-test）
+├── docs/
+│   ├── design/                     # Pencil 設計稿 bloom.pen、設計稿與切版截圖
+│   ├── e2e/                        # E2E Skill 說明與錄影腳本；reports/ 為本機測試報告（不進版控）
+│   └── plans/                      # 開發計畫與歸檔
 │
 ├── src/
 │   ├── database.js                 # 資料庫初始化：建表、WAL 模式、foreign keys、種子資料（admin + 8 個花卉商品）
@@ -87,7 +97,8 @@
     ├── cart.test.js                # 購物車 API 測試
     ├── orders.test.js              # 訂單 API 測試
     ├── adminProducts.test.js       # 後台商品 API 測試
-    └── adminOrders.test.js         # 後台訂單 API 測試
+    ├── adminOrders.test.js         # 後台訂單 API 測試
+    └── pages.test.js               # 頁面渲染與 DOM 鉤子測試
 ```
 
 ## 啟動流程

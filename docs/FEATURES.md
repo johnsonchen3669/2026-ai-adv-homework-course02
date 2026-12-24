@@ -15,6 +15,7 @@
 | 後台頁面 | ✅ 完成 | EJS + Tailwind CSS，依 bloom-design 設計系統改版 |
 | 設計稿 | ✅ 完成 | Pencil 設計稿與切版截圖，見 docs/design/README.md |
 | 測試 | ✅ 完成 | Vitest + supertest，7 個測試檔案 |
+| 綠界金流 E2E 測試 | ✅ 完成 | Claude Code Skill `/e2e-payment-test` 驅動 Playwright MCP，見 docs/e2e/README.md |
 | API 文件 | ✅ 完成 | Swagger/OpenAPI 生成 |
 
 ---

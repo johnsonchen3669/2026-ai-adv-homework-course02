@@ -63,6 +63,7 @@ npm run openapi
 | `npm run css:build` | 編譯並壓縮 CSS |
 | `npm run test` | 執行全部測試 |
 | `npm run openapi` | 生成 openapi.json |
+| `/e2e-payment-test`（在 Claude Code 輸入） | 綠界金流瀏覽器 E2E 測試，見 [e2e/README.md](./e2e/README.md) |
 
 ## 文件索引
 
@@ -73,5 +74,7 @@ npm run openapi
 | [FEATURES.md](./FEATURES.md) | 功能列表與完成狀態（含行為描述） |
 | [TESTING.md](./TESTING.md) | 測試規範與指南 |
 | [CHANGELOG.md](./CHANGELOG.md) | 更新日誌 |
+| [design/README.md](./design/README.md) | 設計稿、設計系統與切版截圖 |
+| [e2e/README.md](./e2e/README.md) | 綠界金流 E2E 測試 Skill 與錄影腳本 |
 | [plans/](./plans/) | 開發計畫目錄 |
 | [plans/archive/](./plans/archive/) | 已完成計畫歸檔 |
